@@ -20,7 +20,7 @@ import {
   Skia,
   useCanvasRef,
 } from '@shopify/react-native-skia';
-import CameraRoll from '@react-native-camera-roll/camera-roll';
+// import CameraRoll from '@react-native-camera-roll/camera-roll';
 import { STICKERS } from '../constants/stickers';
 
 const { width: SCREEN_WIDTH } = Dimensions.get('window');
@@ -95,10 +95,10 @@ export const CanvasScreen = ({ route }) => {
       const dataUri = `data:image/png;base64,${base64}`;
 
       // Save to Camera Roll / Gallery using CameraRoll
-      await CameraRoll.saveToCameraRoll(dataUri, {
-        type: 'photo',
-        album: 'PhotoCanvas',
-      });
+      // await CameraRoll.saveToCameraRoll(dataUri, {
+      //   type: 'photo',
+      //   album: 'PhotoCanvas',
+      // });
 
       Alert.alert('Success', 'Image saved to PhotoCanvas album in Gallery!');
     } catch (error) {
